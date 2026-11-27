@@ -1,13 +1,12 @@
-Hi! My name Adam Domański 😄
+<!--Hi! My name Adam Domański 😄
 ========================================================================================================================================
 
-🌍 I am a Frontend Developer based in Warsaw, Poland.
+<!--🌍 I am a Frontend Developer based in Warsaw, Poland.
 <br/>
 💻 Open to work!
 <br/>
-
-<!-- **Languages & Frameworks**<br> -->
-### Languages & Frameworks
+<!-- **Languages & Frameworks**<br> -->-->
+<!--### Languages & Frameworks
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,react,tailwind,sass&perline=6)](https://skillicons.dev)
 
